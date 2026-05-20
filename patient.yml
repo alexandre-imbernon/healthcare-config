@@ -2,9 +2,6 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
-    properties:
-      hibernate:
-        dialect: org.hibernate.dialect.MySQLDialect
   datasource:
     url: jdbc:mysql://mysql:3306/${DB_HEALTHCARE}?createDatabaseIfNotExist=true
     username: ${DB_HEALTHCARE_USER}
